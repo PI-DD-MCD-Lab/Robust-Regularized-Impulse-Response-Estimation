@@ -4,7 +4,7 @@ MATLAB source accompanying **Regularized System Identification in the Presence o
 
 ## Setup
 
-Download the accompanying `chen2020outlier-dataset.zip` and extract both MAT files into this repository root. Keep their original filenames. In MATLAB, change the current folder to this repository and run `mkdir('out')` before experiments.
+Download both MAT files from the [dataset folder](https://cuhko365-my.sharepoint.com/:f:/g/personal/tschen_cuhk_edu_cn/IgCvo19aMJhMRrRHV1dhJcp4AZ-Fg6wbJp9sI-wqY9R74Ko?e=5TbwhM) and place them in this repository root. Keep their original filenames. In MATLAB, change the current folder to this repository and run `mkdir('out')` before experiments.
 
 The source uses System Identification Toolbox, Control System Toolbox, Optimization Toolbox, and Statistics and Machine Learning Toolbox functions. `metaBatchRun.m` additionally uses Parallel Computing Toolbox and `combvec` (Deep Learning Toolbox).
 
@@ -17,6 +17,8 @@ The source uses System Identification Toolbox, Control System Toolbox, Optimizat
 - `make_sys3.m`: random system generator.
 
 ## Dataset
+
+[Download the dataset](https://cuhko365-my.sharepoint.com/:f:/g/personal/tschen_cuhk_edu_cn/IgCvo19aMJhMRrRHV1dhJcp4AZ-Fg6wbJp9sI-wqY9R74Ko?e=5TbwhM)
 
 - `generatedSystems3.mat`: pre-generated systems used by the simulation driver.
 - `water_tank_data_paper.mat`: water-tank example data.
